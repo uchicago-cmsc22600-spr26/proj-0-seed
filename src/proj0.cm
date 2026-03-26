@@ -1,0 +1,23 @@
+(* proj0.cm
+ *
+ * CMSC 22600 Spring 2026 Sample Code
+ *
+ * COPYRIGHT (c) 2026 John Reppy (https://cs.uchicago.edu/~jhr)
+ * All rights reserved.
+ *)
+
+Library
+
+  structure Eval
+  structure Lambda
+  structure Main
+
+is
+
+  $/basis.cm
+  $/smlnj-lib.cm
+  $/sexp-lib.cm
+
+  eval.sml
+  lambda.sml
+  main.sml
